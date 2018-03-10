@@ -18,7 +18,11 @@ This project needs at least 4 months to be done with all functionalities. Time c
 _**Business Case Analysis Team**_
 
 ***
-* Role> Project Manager/Team Leader(Manages the business case and project team)	Tamara Jovanovic/Project Lead and Developer
-* Role> Project Advisor (Advises team on process improvement technique and regarding technical aspects of the project) 	Tamara Golubovic/ Team Advisor
-* Role> Software Support (Provides all software support for the project) Sasa Joksovic/Developer
-* Role> Software Support(Provides all software support for the project)	Marko Vujicic/Developer
+* Role> Project Manager/Team Leader(Manages the business case and project team)
+_Tamara Jovanovic/Project Lead and Developer_
+* Role> Project Advisor (Advises team on process improvement technique and regarding technical aspects of the project) 	
+  _Tamara Golubovic/ Team Advisor_
+* Role> Software Support (Provides all software support for the project)
+_Sasa Joksovic/Developer_
+* Role> Software Support(Provides all software support for the project)
+_Marko Vujicic/Developer_
